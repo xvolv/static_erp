@@ -1,0 +1,26 @@
+{
+ "content": null,
+ "creation": "2026-12-03 17:04:45.250144",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-12-03 17:04:45.250144",
+ "modified_by": "Administrator",
+ "module": "Static Erp",
+ "name": "shop-owner",
+ "owner": "Administrator",
+ "page_name": "shop-owner",
+ "roles": [
+  {
+   "role": "Shop Owner"
+  },
+  {
+   "role": "System Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "My Business"
+}

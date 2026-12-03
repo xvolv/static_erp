@@ -6,6 +6,7 @@ frappe.pages["shop-home"].on_page_load = function (wrapper) {
 		["💵", __("Take Payment"), () => frappe.set_route("take-payment")],
 		["📋", __("Who Owes Me"), () => frappe.set_route("List", "Sales Invoice", { docstatus: 1, outstanding_amount: [">", 0] })],
 	];
+	if (frappe.user.has_role(["Shop Owner", "System Manager"])) tiles.push(["📈", __("My Business"), () => frappe.set_route("shop-owner")]);
 	const $grid = $('<div class="shop-tiles"></div>').appendTo(page.main);
 	tiles.forEach(([icon, label, go]) => {
 		$('<button class="shop-tile"></button>').append($("<span>").text(icon), $("<b>").text(label)).on("click", go).appendTo($grid);

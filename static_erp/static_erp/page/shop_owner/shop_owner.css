@@ -1,0 +1,5 @@
+.owner { padding: 20px; }
+.owner-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 16px; }
+.owner-tile, .owner-box { padding: 18px; border: 1px solid var(--border-color); border-radius: 14px; background: var(--card-bg); }
+.owner-tile b { font-size: 26px; }
+.owner-row { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; border-top: 1px solid var(--border-color); }

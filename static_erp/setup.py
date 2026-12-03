@@ -13,8 +13,9 @@ WORK = {
 
 def setup_shop_role():
 	"""Create the Shop Seller role and its permissions. Safe to run many times."""
-	if not frappe.db.exists("Role", ROLE):
-		frappe.get_doc({"doctype": "Role", "role_name": ROLE, "desk_access": 1}).insert(ignore_permissions=True)
+	for role in (ROLE, "Shop Owner"):
+		if not frappe.db.exists("Role", role):
+			frappe.get_doc({"doctype": "Role", "role_name": role, "desk_access": 1}).insert(ignore_permissions=True)
 	for dt in [*READ, *WORK]:
 		if not frappe.db.exists("Custom DocPerm", {"parent": dt, "role": ROLE, "permlevel": 0}):
 			add_permission(dt, ROLE, 0)
