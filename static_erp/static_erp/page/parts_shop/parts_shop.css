@@ -1,0 +1,9 @@
+.parts-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 16px; padding: 16px; }
+.part-card { display: block; border: 1px solid var(--border-color); border-radius: 12px; overflow: hidden; background: var(--card-bg); color: var(--text-color); }
+.part-card:hover { text-decoration: none; box-shadow: var(--shadow-md); }
+.part-card img { width: 100%; height: 170px; object-fit: contain; background: #f1f5f9; }
+.part-body { padding: 12px; }
+.part-name { font-weight: 600; }
+.part-price { font-size: 18px; font-weight: 700; margin: 6px 0; }
+.part-badge { display: inline-block; margin: 2px 4px 2px 0; padding: 2px 8px; border-radius: 10px; background: #dcfce7; color: #166534; font-size: 12px; }
+.part-out { background: #fee2e2; color: #991b1b; }

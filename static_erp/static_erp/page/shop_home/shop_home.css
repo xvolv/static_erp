@@ -1,0 +1,4 @@
+.shop-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; padding: 24px; }
+.shop-tile { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 36px 16px; border: 1px solid var(--border-color); border-radius: 16px; background: var(--card-bg); color: var(--text-color); font-size: 18px; }
+.shop-tile span { font-size: 44px; }
+.shop-tile:hover { box-shadow: var(--shadow-md); }
