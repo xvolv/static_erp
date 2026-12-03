@@ -1,0 +1,3 @@
+.pay-list { padding: 20px; max-width: 800px; }
+.pay-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px; margin-bottom: 12px; border: 1px solid var(--border-color); border-radius: 12px; background: var(--card-bg); }
+.pay-amount { font-size: 18px; font-weight: 700; }

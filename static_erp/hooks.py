@@ -280,9 +280,6 @@ app_license = "gpl-3.0"
 
 # Run our check each time a Sales Invoice is saved
 doc_events = {
-	"Sales Invoice": {
-		"validate": "static_erp.sales_invoice.check_phone",
-	},
 	"Item": {
 		"validate": "static_erp.item.check_years",
 	},
@@ -290,10 +287,12 @@ doc_events = {
 
 # Database records to export as files, so other sites get them too
 fixtures = [
-	{"dt": "Custom Field", "filters": [["name", "in", ["Sales Invoice-custom_delivery_phone", "Item-custom_parts_tab", "Item-custom_fitments", "Item-custom_cross_numbers"]]]},
+	{"dt": "Custom Field", "filters": [["name", "in", ["Item-custom_parts_tab", "Item-custom_fitments", "Item-custom_cross_numbers"]]]},
 ]
 
 # Simple screens and permissions for shop sellers
-app_include_js = "/assets/static_erp/js/shop.js"
+app_include_js = "shop.bundle.js"
 after_install = "static_erp.setup.setup_shop_role"
 after_migrate = "static_erp.setup.setup_shop_role"
+
+doctype_js = {"Sales Invoice": "public/js/sales_invoice.js"}

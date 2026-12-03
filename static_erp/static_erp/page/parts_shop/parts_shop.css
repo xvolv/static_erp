@@ -7,3 +7,5 @@
 .part-price { font-size: 18px; font-weight: 700; margin: 6px 0; }
 .part-badge { display: inline-block; margin: 2px 4px 2px 0; padding: 2px 8px; border-radius: 10px; background: #dcfce7; color: #166534; font-size: 12px; }
 .part-out { background: #fee2e2; color: #991b1b; }
+.part-sell { margin-top: 10px; }
+.sell-pic { display: block; height: 130px; margin: 0 auto 12px; border-radius: 12px; }

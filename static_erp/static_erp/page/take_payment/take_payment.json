@@ -1,0 +1,26 @@
+{
+ "content": null,
+ "creation": "2026-12-03 16:40:23.186265",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2026-12-03 16:40:23.186265",
+ "modified_by": "Administrator",
+ "module": "Static Erp",
+ "name": "take-payment",
+ "owner": "Administrator",
+ "page_name": "take-payment",
+ "roles": [
+  {
+   "role": "Shop Seller"
+  },
+  {
+   "role": "System Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Take Payment"
+}
